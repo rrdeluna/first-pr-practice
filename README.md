@@ -8,7 +8,7 @@ A tiny greeting utility, used as a first-PR practice project.
 python greet.py Ada
 ```
 
-This will print a friendly greeting to the user, welcomming them by name.
+This will print a friendly greeting to the user, welcoming them by name.
 
 ## Running tests
 
